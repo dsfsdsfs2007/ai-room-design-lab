@@ -1,0 +1,5 @@
+project = 'AI Room Design Lab'
+author = 'AI Room Design Lab'
+release = '1.0'
+master_doc = 'index'
+html_title = 'AI Room Design Lab'
